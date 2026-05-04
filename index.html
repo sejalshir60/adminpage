@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ecommerce Admin Dashboard</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h4>Admin</h4>
+    <hr>
+    <a href="#">Dashboard</a>
+    <a href="#">Orders</a>
+    <a href="#">Products</a>
+    <a href="#">Customers</a>
+    <a href="#">Reports</a>
+    <a href="#">Settings</a>
+  </div>
+
+  <!-- Main Content -->
+  <div class="content">
+    <h2 class="mb-4">Dashboard Overview</h2>
+
+    <!-- Cards -->
+    <div class="row g-4">
+
+      <div class="col-md-3">
+        <div class="card card-1 p-3">
+          <h6>Total Sales</h6>
+          <h3>₹75,000</h3>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card card-2 p-3">
+          <h6>Orders</h6>
+          <h3>1,200</h3>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card card-3 p-3">
+          <h6>Customers</h6>
+          <h3>850</h3>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card card-4 p-3">
+          <h6>Products</h6>
+          <h3>320</h3>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Table -->
+    <div class="mt-5">
+      <h4>Recent Orders</h4>
+
+      <table class="table table-striped table-hover mt-3">
+        <thead class="table-dark">
+          <tr>
+            <th>#</th>
+            <th>Customer</th>
+            <th>Product</th>
+            <th>Status</th>
+            <th>Amount</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Rahul</td>
+            <td>Smartphone</td>
+            <td><span class="badge bg-success">Delivered</span></td>
+            <td>₹15,000</td>
+          </tr>
+
+          <tr>
+            <td>2</td>
+            <td>Anjali</td>
+            <td>Headphones</td>
+            <td><span class="badge bg-warning">Pending</span></td>
+            <td>₹2,000</td>
+          </tr>
+
+          <tr>
+            <td>3</td>
+            <td>Amit</td>
+            <td>Laptop</td>
+            <td><span class="badge bg-danger">Cancelled</span></td>
+            <td>₹55,000</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+
+</body>
+</html>
